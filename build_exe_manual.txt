@@ -1,0 +1,16 @@
+MANUAL BUILD INSTRUCTIONS
+==========================
+
+If the batch file doesn't work, run these commands one by one in Command Prompt or PowerShell:
+
+1. Install PyInstaller:
+   python -m pip install pyinstaller
+
+2. Build the executable:
+   python -m PyInstaller --name="NexusPlayer" --onefile --windowed --hidden-import=vlc --hidden-import=tkinter main.py
+
+3. Find your exe in the 'dist' folder
+
+NOTE: Use "python -m PyInstaller" (with capital P and I) instead of just "pyinstaller"
+This works more reliably on Windows systems.
+
